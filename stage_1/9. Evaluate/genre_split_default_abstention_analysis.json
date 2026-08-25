@@ -1,0 +1,22 @@
+{
+  "n_total": 2945,
+  "n_abstained": 1076,
+  "n_decided": 1869,
+  "abstain_rate": 0.3654,
+  "all_articles": {
+    "n": 2945,
+    "accuracy": 0.4716,
+    "f1_macro": 0.4207,
+    "precision_macro": 0.44,
+    "recall_macro": 0.4253,
+    "roc_auc": 0.4585
+  },
+  "decided_only": {
+    "n": 1869,
+    "accuracy": 0.3799,
+    "f1_macro": 0.3731,
+    "precision_macro": 0.4828,
+    "recall_macro": 0.4778,
+    "roc_auc": 0.5026
+  }
+}

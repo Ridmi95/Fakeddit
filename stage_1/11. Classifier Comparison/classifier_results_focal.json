@@ -1,0 +1,18 @@
+{
+  "loss_type": "focal",
+  "model_name": "xlm-roberta-base",
+  "epochs": 3,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "focal_gamma": 2.0,
+  "n_train": 18915,
+  "n_val": 6306,
+  "n_test": 6306,
+  "test_metrics": {
+    "accuracy": 0.9049,
+    "f1_macro": 0.9031,
+    "precision_macro": 0.9021,
+    "recall_macro": 0.9043,
+    "roc_auc": 0.9664
+  }
+}

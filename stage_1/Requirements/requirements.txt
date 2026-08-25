@@ -1,0 +1,71 @@
+# requirements.txt
+# ─────────────────
+# Single source of truth for every package this project needs, across all
+# stages. Install everything in one go with:
+#
+#   source "/Users/ridmiekanayake/Desktop/Fakeddit/.venv/bin/activate"
+#   pip install -r requirements.txt
+#
+# WHY one shared requirements.txt instead of installing packages stage by
+# stage as errors come up: that approach (what's been happening so far) is
+# exactly what caused the repeated "ImportError: No module named X" issues
+# — different interpreters end up with different partial sets of packages
+# installed. Pinning everything here, once, into the one interpreter
+# (.venv) that both VS Code and your terminal now default to, means every
+# stage's dependencies are guaranteed present from the start.
+
+# ── Already installed in .venv (confirmed via pip list) ──────────────────
+# Used by: 1. EDA, 2. Preprocessing
+pandas>=2.0
+numpy>=1.26
+pyarrow>=14.0          # parquet read/write support for pandas
+scikit-learn>=1.3
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+requests>=2.31
+
+# ── STAGE: 3. Classifier (classifier.py) ──────────────────────────────────
+# XLM-RoBERTa-Large binary classifier (B2 baseline), training + inference.
+torch>=2.2
+transformers>=4.38
+
+# ── STAGE: 4. Topic Extraction (topic_extraction.py) ──────────────────────
+# KeyBERT extraction backed by a multilingual sentence-transformer encoder.
+keybert>=0.8
+sentence-transformers>=2.5
+
+# keyphrase-vectorizers is OPTIONAL — install separately, not via this file.
+# WHY: on Python 3.13, keyphrase-vectorizers pulls in spacy -> blis, and
+# blis currently fails to compile from source on 3.13 (no prebuilt wheel
+# yet). topic_extraction.py already has a built-in fallback (plain n-gram
+# extraction via C.KEYPHRASE_NGRAM_RANGE) for exactly this situation — see
+# the try/except in TopicExtractor.extract(). The pipeline runs correctly
+# without this package; phrase quality is slightly lower (n-grams instead
+# of POS-tagged noun phrases) until either a Python 3.13 wheel becomes
+# available or you switch to Python 3.11/3.12 in a separate venv.
+#
+# To attempt it anyway (optional, may fail on 3.13):
+#   pip install keyphrase-vectorizers
+# keyphrase-vectorizers>=0.0.13
+
+# ── STAGE: 5. Position Ranking (position_ranking.py) ──────────────────────
+# No extra packages — only uses Python stdlib (re, dataclasses) plus
+# config.py. Listed here for completeness/documentation only.
+
+# ── STAGE: 6. Agent Verifier (agent_verifier.py) — not built yet ─────────
+# Will need this once agent_verifier.py is written:
+wikipedia-api>=0.6     # background corroboration source (Wikipedia queries)
+# requests is already listed above and covers the ClaimBuster / Google
+# Fact Check API calls too — no separate package needed for those.
+
+# ── STAGE: 8. Calibration (calibration.py) ────────────────────────────────
+# Temperature scaling + reliability diagrams.
+scipy>=1.11             # minimize_scalar, used by TemperatureScaler.fit()
+# torch and matplotlib are already listed above and cover the rest.
+
+# ── STAGE: 9. Evaluate (evaluate.py) ───────────────────────────────────────
+# No new packages beyond what's already listed — it imports from
+# classifier.py, calibration.py, topic_extraction.py, position_ranking.py,
+# and (once built) agent_verifier.py / trust_score.py, all of whose
+# dependencies are already covered above.

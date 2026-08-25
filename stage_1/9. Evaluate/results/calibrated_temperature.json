@@ -1,0 +1,7 @@
+{
+  "source_file": "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/pipeline_val_results.json",
+  "temperature": 2.2931,
+  "ece_before": 0.2729,
+  "ece_after": 0.2197,
+  "n_rows": 2798
+}

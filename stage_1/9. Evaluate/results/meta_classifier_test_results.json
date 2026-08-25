@@ -1,0 +1,25 @@
+{
+  "val_input": "../9. Evaluate/results/genre_split_val.json",
+  "test_input": "../9. Evaluate/results/genre_split_default.json",
+  "n_val": 2945,
+  "n_test": 2945,
+  "accuracy": 0.6856,
+  "roc_auc": 0.6919,
+  "f1_macro": 0.6338,
+  "coefficients": {
+    "mean_adjusted_score": -0.16588501187873642,
+    "weighted_mean_score": 0.001170763164029621,
+    "min_adjusted_score": 0.026423845259680653,
+    "max_adjusted_score": 0.04015278748199856,
+    "score_range": 0.003704842825487755,
+    "verified_ratio": 0.27350649083412654,
+    "coverage_rate": 0.27248743927793656,
+    "n_topics": 1.057138152295358,
+    "n_verified": -0.7938803173872195,
+    "google_factcheck_rate": 0.2418986329286889,
+    "wikipedia_rate": 0.09162007197215144,
+    "stance_refutes_ratio": -0.037026839022580305,
+    "stance_supports_ratio": -0.11451685483562346,
+    "stance_neutral_ratio": -0.2908548793635221
+  }
+}

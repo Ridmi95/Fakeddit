@@ -1,0 +1,54 @@
+{
+  "base_model_dir": "/Users/ridmiekanayake/Desktop/Fakeddit/stage_1/12. Stance Model/final_model",
+  "output_model_dir": "/Users/ridmiekanayake/Desktop/Fakeddit/stage_1/12. Stance Model/final_model_casual",
+  "dataset": "RumourEval 2019 (strombergnlp/rumoureval_2019)",
+  "n_train": 1174,
+  "n_val": 208,
+  "epochs": 3,
+  "learning_rate": 1e-05,
+  "class_weights": {
+    "unrelated": 1.0,
+    "discuss": 1.15487802028656,
+    "agree": 0.6717363595962524,
+    "disagree": 1.1733856201171875
+  },
+  "val_classification_report": {
+    "unrelated": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "discuss": {
+      "precision": 0.65625,
+      "recall": 0.75,
+      "f1-score": 0.7,
+      "support": 56.0
+    },
+    "agree": {
+      "precision": 0.8,
+      "recall": 0.5773195876288659,
+      "f1-score": 0.6706586826347305,
+      "support": 97.0
+    },
+    "disagree": {
+      "precision": 0.43243243243243246,
+      "recall": 0.5818181818181818,
+      "f1-score": 0.49612403100775193,
+      "support": 55.0
+    },
+    "accuracy": 0.625,
+    "macro avg": {
+      "precision": 0.4721706081081081,
+      "recall": 0.47728444236176193,
+      "f1-score": 0.4666956784106206,
+      "support": 208.0
+    },
+    "weighted avg": {
+      "precision": 0.6641047297297298,
+      "recall": 0.625,
+      "f1-score": 0.632407278466323,
+      "support": 208.0
+    }
+  }
+}

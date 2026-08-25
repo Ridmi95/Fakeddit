@@ -1,0 +1,590 @@
+[
+  {
+    "trust_pct": 41.6,
+    "coverage_rate": 0.8,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "clean energy transition",
+        "position": "first_sentence",
+        "weighted_score": 0.164,
+        "verify_score": 0.55,
+        "stance": "neutral",
+        "stance_strength": 0.0,
+        "adjusted_score": 0.55,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia page match (entity confirmation only, not claim verification): An energy transition is a major structural change to energy supply and consumption in an energy system. Currently, a transition to sustainable energy is underway to limit climate change. Most of the sustainable energy is renewable energy. Therefore, another term for energy transition is renewable energy transition. The current transition aims to reduce greenhouse gas emissions from energy quickly and sustainably, mostly by phasing-down fossil fuels and changing as many processes as possible to operate on low carbon electricity"
+        ]
+      },
+      {
+        "rank": 2,
+        "phrase": "germany",
+        "position": "first_sentence",
+        "weighted_score": 0.141,
+        "verify_score": 0.0,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"false\" (AFP Fact Check)"
+        ]
+      },
+      {
+        "rank": 3,
+        "phrase": "public power grid",
+        "position": "first_sentence",
+        "weighted_score": 0.14,
+        "verify_score": 0.52,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): Power Grid Corporation of India Limited is an Indian central public sector undertaking under the ownership of the Ministry of Power, Government of India"
+        ]
+      },
+      {
+        "rank": 4,
+        "phrase": "electricity",
+        "position": "first_sentence",
+        "weighted_score": 0.138,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 5,
+        "phrase": "solar power generation capacity",
+        "position": "body",
+        "weighted_score": 0.099,
+        "verify_score": 0.52,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): July 2026, India&#039;s solar power installed capacity reached 164.59 GWAC. The nation is one of the world&#039;s fastest adopters of solar power, making it the third-largest"
+        ]
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_real_01",
+    "true_label": 1,
+    "category": "real",
+    "source_note": "Good Good Good, 'Good News This Week: August 8, 2026' (goodgoodgood.co)",
+    "text": "Germany reached a historic milestone in its clean energy transition in July 2026, feeding a record 12 billion kilowatt-hours of solar electricity into the public power grid in a single month. An analysis noted that the actual volume of solar power generated was even higher, since electricity consumed on-site is not included in public grid statistics. Average midday solar power output exceeded 40,000 megawatts, displacing a significant amount of electricity that would otherwise have come from coal- and gas-fired power plants. The milestone underscores the country's rapid expansion of solar power generation capacity over the past several years, as Germany continues to phase out fossil fuel and nuclear electricity generation in favour of renewable sources."
+  },
+  {
+    "trust_pct": 31.4,
+    "coverage_rate": 0.8,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "deforestation alerts",
+        "position": "first_sentence",
+        "weighted_score": 0.202,
+        "verify_score": 0.0,
+        "stance": "neutral",
+        "stance_strength": 0.0,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"partly false\" (AFP Fact Check)"
+        ]
+      },
+      {
+        "rank": 2,
+        "phrase": "lowest level",
+        "position": "first_sentence",
+        "weighted_score": 0.093,
+        "verify_score": 1.0,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 1.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"correct, although it\u2019s been falling since the 1960s under different governments.\" (Full Fact)"
+        ]
+      },
+      {
+        "rank": 3,
+        "phrase": "amazon region",
+        "position": "body",
+        "weighted_score": 0.082,
+        "verify_score": 0.0,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"false\" (Snopes)"
+        ]
+      },
+      {
+        "rank": 4,
+        "phrase": "brazil",
+        "position": "body",
+        "weighted_score": 0.065,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 5,
+        "phrase": "new satellite data",
+        "position": "first_sentence",
+        "weighted_score": 0.064,
+        "verify_score": 0.52,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): A communications satellite is an artificial satellite that relays and amplifies radio telecommunication signals via a transponder; it creates a communication"
+        ]
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_real_02",
+    "true_label": 1,
+    "category": "real",
+    "source_note": "Positive News, 'What went right this week' (positive.news, Aug 14 2026), citing INPE satellite data",
+    "text": "Deforestation alerts in the Brazilian Amazon have fallen to their lowest level in 13 years, according to new satellite data released this month. Brazil's National Institute for Space Research, known as INPE, detected deforestation alerts covering 2,874 square kilometres in the 12 months ending July 31, 2026. That figure is down by more than a third compared with the previous 12-month period, and 55.6 percent below the average recorded over the last decade. Environmental researchers have attributed the decline to a combination of stronger enforcement against illegal logging operations, expanded satellite monitoring coverage, and increased cooperation between federal and state environmental agencies in the Amazon region."
+  },
+  {
+    "trust_pct": 50.9,
+    "coverage_rate": 1.0,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "domestic investment",
+        "position": "first_para",
+        "weighted_score": 0.125,
+        "verify_score": 0.52,
+        "stance": "neutral",
+        "stance_strength": 0.0,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): Gross private domestic investment is the measure of physical investment used in computing GDP in the measurement of nations&#039; economic activity. This is"
+        ]
+      },
+      {
+        "rank": 2,
+        "phrase": "united states",
+        "position": "first_sentence",
+        "weighted_score": 0.117,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"fake\" (Snopes.com)"
+        ]
+      },
+      {
+        "rank": 3,
+        "phrase": "unprecedented manufacturing boom",
+        "position": "body",
+        "weighted_score": 0.098,
+        "verify_score": 0.52,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): Baby boomers, often shortened to boomers, are the demographic cohort preceded by the Silent Generation and followed by Generation X. The generation is"
+        ]
+      },
+      {
+        "rank": 4,
+        "phrase": "president",
+        "position": "first_sentence",
+        "weighted_score": 0.097,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"fake\" (Snopes.com)"
+        ]
+      },
+      {
+        "rank": 5,
+        "phrase": "largest number",
+        "position": "first_para",
+        "weighted_score": 0.075,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"unproven\" (Snopes)"
+        ]
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_fake_01",
+    "true_label": 0,
+    "category": "fake",
+    "source_note": "CNN Politics fact check, 'Trump's false claims at his NATO press conference' (Jul 8 2026) \u2014 the $19.2 trillion figure is explicitly debunked",
+    "text": "During a press conference this week, the president claimed that the United States now has $19.2 trillion invested domestically in just one year of his current administration, citing it as evidence of an unprecedented manufacturing boom. He stated that the country has the largest number of plants being built for the most money in American history, spanning car plants, AI plants, pharmaceutical plants, and other manufacturing facilities across the country. The claim was made as part of a broader argument that domestic investment has surged to historic highs under the current administration's economic policies, with the president describing it as the greatest one-year investment total the country has ever recorded."
+  },
+  {
+    "trust_pct": 16.5,
+    "coverage_rate": 1.0,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "covid-19 vaccines",
+        "position": "first_sentence",
+        "weighted_score": 0.175,
+        "verify_score": 0.0,
+        "stance": "neutral",
+        "stance_strength": 0.0,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"false\" (Rappler)"
+        ]
+      },
+      {
+        "rank": 2,
+        "phrase": "vaccine",
+        "position": "first_sentence",
+        "weighted_score": 0.153,
+        "verify_score": 0.0,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"false\" (AFP Fact Check)"
+        ]
+      },
+      {
+        "rank": 3,
+        "phrase": "vaccination strategy",
+        "position": "body",
+        "weighted_score": 0.103,
+        "verify_score": 0.52,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.52,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia search snippet (entity confirmation only, not claim verification): The pulse vaccination strategy is a method used to eradicate an epidemic by repeatedly vaccinating a group at risk, over a defined age range, until the"
+        ]
+      },
+      {
+        "rank": 4,
+        "phrase": "united kingdom government",
+        "position": "first_sentence",
+        "weighted_score": 0.093,
+        "verify_score": 0.0,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"false. the @ukgov account has been suspended, but this is not the official uk government x account.\" (Full Fact)"
+        ]
+      },
+      {
+        "rank": 5,
+        "phrase": "regulatory approval",
+        "position": "first_para",
+        "weighted_score": 0.086,
+        "verify_score": 0.55,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.55,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Wikipedia page match (entity confirmation only, not claim verification): Regulation is the management of complex systems according to a set of rules and trends. In systems theory, these types of rules exist in various fields of biology and society, but the term has slightly different meanings according to context. For example:in government, typically regulation refers to the delegated legislation which is adopted to enforce primary legislation; including land-use regulation\nin economics: regulatory economics\nin finance: financial regulation\nin business, industry self-regulation occurs through self-regulatory organizations and trade associations which allow industries to set and enforce rules with less government involvement; and,\nin biology, gene regulation and metabolic regulation allow living organisms to adapt to their environment and maintain homeostasis;\nin psychology, self-regulation theory is the study of how individuals regulate their thoughts and behaviors to reach goals."
+        ]
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_fake_02",
+    "true_label": 0,
+    "category": "fake",
+    "source_note": "PolitiFact, 'False claim UK approved plan to spray COVID-19 vaccines from airplanes' \u2014 long-debunked viral claim",
+    "text": "A viral social media post claims that the United Kingdom government has officially approved a plan to spray COVID-19 vaccines over populated areas from airplanes, describing it as a new mass-vaccination strategy intended to reach residents who have not yet received a vaccine dose. The post alleges that the aerial spraying program has already received regulatory approval and is being prepared for rollout in major cities across the country, with the vaccine formulated to be absorbed through inhalation rather than injection. Supporters of the claim argue that this represents a covert effort to vaccinate the population without individual consent, and the post has been shared widely across multiple social media platforms since it first appeared."
+  },
+  {
+    "trust_pct": 50.0,
+    "coverage_rate": 0.0,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "intact megalodon tooth",
+        "position": "first_sentence",
+        "weighted_score": 0.156,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 2,
+        "phrase": "family beach outing",
+        "position": "first_sentence",
+        "weighted_score": 0.147,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 3,
+        "phrase": "prehistoric history",
+        "position": "first_sentence",
+        "weighted_score": 0.113,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 4,
+        "phrase": "unforgettable trip",
+        "position": "first_sentence",
+        "weighted_score": 0.106,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 5,
+        "phrase": "new jersey beach",
+        "position": "first_sentence",
+        "weighted_score": 0.105,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_abstain_01",
+    "true_label": 1,
+    "category": "abstain",
+    "source_note": "SunnySkyz, 'Family Finds Rare Megalodon Tooth Hidden Inside a Rock on New Jersey Beach' (Aug 15 2026) \u2014 real but too niche/local for fact-check indexing",
+    "text": "A family beach outing turned into an unforgettable trip through prehistoric history when a Pennsylvania family discovered a large, intact megalodon tooth hidden inside a rock on a New Jersey beach. The family had been walking along the shoreline collecting ordinary shells and stones when one of the children noticed an unusually shaped rock with a dark, serrated edge protruding from its surface. On closer inspection, the object turned out to be a fossilized tooth from a megalodon, an extinct species of giant shark that lived millions of years ago and could grow to more than 50 feet in length. Fossil collectors say megalodon teeth occasionally wash up on beaches along the Atlantic coast, though finding one still embedded in a rock is considered unusual. The family has since had the tooth examined by a local fossil expert, who confirmed its authenticity."
+  },
+  {
+    "trust_pct": 38.6,
+    "coverage_rate": 0.6,
+    "topic_breakdown": [
+      {
+        "rank": 1,
+        "phrase": "problem",
+        "position": "first_sentence",
+        "weighted_score": 0.089,
+        "verify_score": 0.0,
+        "stance": "neutral",
+        "stance_strength": 0.0,
+        "adjusted_score": 0.0,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"incorrect attribution\" (Snopes)"
+        ]
+      },
+      {
+        "rank": 2,
+        "phrase": "someone",
+        "position": "first_sentence",
+        "weighted_score": 0.084,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"legend\" (Snopes)"
+        ]
+      },
+      {
+        "rank": 3,
+        "phrase": "waters",
+        "position": "first_para",
+        "weighted_score": 0.079,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": true,
+        "included_in_trust_pct": true,
+        "evidence_count": 1,
+        "evidence": [
+          "Google Fact Check verdict: \"unsupported\" (FactCheck.org)"
+        ]
+      },
+      {
+        "rank": 4,
+        "phrase": "initiative",
+        "position": "body",
+        "weighted_score": 0.069,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      },
+      {
+        "rank": 5,
+        "phrase": "local families",
+        "position": "body",
+        "weighted_score": 0.068,
+        "verify_score": 0.5,
+        "stance": null,
+        "stance_strength": null,
+        "adjusted_score": 0.5,
+        "check_worthy": true,
+        "verified": false,
+        "included_in_trust_pct": true,
+        "evidence_count": 0,
+        "evidence": []
+      }
+    ],
+    "stance_mode": "soft",
+    "max_stance_correction": 0.5,
+    "stance_scope": "central_topic",
+    "unverified_handling": "abstain",
+    "aggregation_mode": "weighted_mean",
+    "row_id": "manual_abstain_02",
+    "true_label": 1,
+    "category": "abstain",
+    "source_note": "SunnySkyz, 'Man Cuts Grass After Seeing Students Waiting at Bus Stop in Dangerous Conditions' (Aug 14 2026) \u2014 real but too niche/local for fact-check indexing",
+    "text": "Sometimes seeing a problem is all it takes to inspire someone to become part of the solution. That is exactly what happened when a local resident named Mark Waters noticed women and young children walking alongside a busy road and waiting for a school bus in grass that was taller than some of the children themselves. Concerned about the safety risk posed by the overgrown vegetation and the proximity of fast-moving traffic, Waters decided to take matters into his own hands. He retrieved his own lawn mower and spent the morning cutting back the grass along the roadside near the bus stop, clearing a safer waiting area for the children in his neighbourhood. Neighbours who witnessed the act of kindness shared photos and thanked Waters online, saying his initiative made the daily school commute noticeably safer for local families."
+  }
+]

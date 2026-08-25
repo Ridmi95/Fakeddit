@@ -1,0 +1,52 @@
+{
+  "n_rows": 2945,
+  "threshold": 0.5,
+  "calibrated": false,
+  "unverified_handling": "abstain",
+  "aggregation_mode": "weighted_mean",
+  "threshold_optimization": null,
+  "input_file": "results/genre_split__min_cov.json",
+  "literature": [],
+  "full_pipeline": {
+    "accuracy": 0.3379,
+    "f1_macro": 0.3368,
+    "precision_macro": 0.4818,
+    "recall_macro": 0.484,
+    "roc_auc": 0.4624,
+    "n_abstained": 240,
+    "n_decided": 2705,
+    "abstain_rate": 0.0815,
+    "coverage_rate": 0.7708
+  },
+  "genre_driven_subset": {
+    "accuracy": 0.3438,
+    "f1_macro": 0.3422,
+    "precision_macro": 0.4809,
+    "recall_macro": 0.4835,
+    "roc_auc": 0.4572,
+    "n_abstained": 226,
+    "n_decided": 2359,
+    "abstain_rate": 0.0874,
+    "n_rows": 2585
+  },
+  "non_genre_subset": {
+    "accuracy": 0.2977,
+    "f1_macro": 0.2975,
+    "precision_macro": 0.4908,
+    "recall_macro": 0.4902,
+    "roc_auc": 0.5212,
+    "n_abstained": 14,
+    "n_decided": 346,
+    "abstain_rate": 0.0389,
+    "n_rows": 360
+  },
+  "content_based_subset": null,
+  "plots": [
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_01_roc_curve.png",
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_02_precision_recall_curve.png",
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_03_trust_score_distribution.png",
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_04_confusion_matrix.png",
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_05_coverage_breakdown.png",
+    "/content/drive/MyDrive/FakedditNew/stage_1/9. Evaluate/results/eval_06_genre_split_comparison.png"
+  ]
+}

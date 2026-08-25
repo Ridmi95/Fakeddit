@@ -1,0 +1,60 @@
+{
+  "model_name": "xlm-roberta-base",
+  "labels": [
+    "unrelated",
+    "discuss",
+    "agree",
+    "disagree"
+  ],
+  "n_train": 4250,
+  "n_val": 750,
+  "epochs": 1,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "class_weights": {
+    "unrelated": 0.06799408793449402,
+    "discuss": 0.2792518138885498,
+    "agree": 0.6753790378570557,
+    "disagree": 2.977375030517578
+  },
+  "val_classification_report": {
+    "unrelated": {
+      "precision": 0.8871252204585538,
+      "recall": 0.9178832116788321,
+      "f1-score": 0.9022421524663677,
+      "support": 548.0
+    },
+    "discuss": {
+      "precision": 0.581081081081081,
+      "recall": 0.6417910447761194,
+      "f1-score": 0.6099290780141844,
+      "support": 134.0
+    },
+    "agree": {
+      "precision": 0.42857142857142855,
+      "recall": 0.2727272727272727,
+      "f1-score": 0.3333333333333333,
+      "support": 55.0
+    },
+    "disagree": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "accuracy": 0.8053333333333333,
+    "macro avg": {
+      "precision": 0.4741944325277659,
+      "recall": 0.45810038229555605,
+      "f1-score": 0.46137614095347135,
+      "support": 750.0
+    },
+    "weighted avg": {
+      "precision": 0.7834412189967745,
+      "recall": 0.8053333333333333,
+      "f1-score": 0.7926567057850714,
+      "support": 750.0
+    }
+  },
+  "final_model_dir": "/Users/ridmiekanayake/Desktop/Fakeddit/stage_1/12. Stance Model/final_model"
+}
